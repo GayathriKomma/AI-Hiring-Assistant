@@ -1,0 +1,13 @@
+Job Title: Data Analyst
+
+We are seeking a Data Analyst to interpret data and generate insights.
+
+Responsibilities:
+- Analyze datasets to identify trends
+- Create dashboards and reports
+- Use SQL for data querying
+- Communicate insights to stakeholders
+- Perform business analysis
+
+Required Skills:
+SQL, Excel, Power BI, Tableau, Python, Data Visualization, Statistics, Business Intelligence

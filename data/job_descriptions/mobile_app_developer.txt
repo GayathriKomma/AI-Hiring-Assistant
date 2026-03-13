@@ -1,0 +1,13 @@
+Job Title: Mobile App Developer
+
+We are looking for a Mobile App Developer to build Android and iOS applications.
+
+Responsibilities:
+- Develop mobile apps using Flutter or React Native
+- Integrate APIs and third-party services
+- Optimize app performance
+- Maintain app security
+- Publish apps to app stores
+
+Required Skills:
+Flutter, Dart, React Native, Android, iOS, Firebase, REST APIs, Mobile UI/UX

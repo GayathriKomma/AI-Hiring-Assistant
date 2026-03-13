@@ -1,0 +1,13 @@
+Job Title: Frontend Developer
+
+We are hiring a Frontend Developer who can create responsive and interactive web interfaces.
+
+Responsibilities:
+- Develop UI components using React.js
+- Ensure responsive design across devices
+- Integrate APIs with frontend
+- Improve website performance
+- Maintain UI/UX standards
+
+Required Skills:
+HTML, CSS, JavaScript, React.js, Redux, Tailwind CSS, REST APIs, Web Performance Optimization

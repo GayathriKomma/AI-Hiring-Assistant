@@ -1,0 +1,14 @@
+Job Title: Software Engineer
+
+We are seeking a Software Engineer with strong knowledge of Data Structures and Algorithms. 
+The candidate should be proficient in Python or Java and have experience building scalable backend systems.
+
+Responsibilities:
+- Develop REST APIs and backend services
+- Work with databases like PostgreSQL and MongoDB
+- Implement system design principles
+- Optimize performance of applications
+- Collaborate with cross-functional teams
+
+Required Skills:
+Python, Java, DSA, System Design, OOP, REST APIs, SQL, Git, Problem Solving

@@ -1,0 +1,13 @@
+Job Title: Data Scientist
+
+We are looking for a Data Scientist who can analyze large datasets and build predictive models.
+
+Responsibilities:
+- Data cleaning and preprocessing
+- Build ML models using supervised and unsupervised learning
+- Data visualization using tools
+- Deploy ML models into production
+- Perform statistical analysis
+
+Required Skills:
+Python, Machine Learning, Deep Learning, NLP, Pandas, NumPy, Scikit-learn, TensorFlow, SQL, Statistics

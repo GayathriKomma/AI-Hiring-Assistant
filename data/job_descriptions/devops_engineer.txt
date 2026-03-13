@@ -1,0 +1,13 @@
+Job Title: DevOps Engineer
+
+We are seeking a DevOps Engineer to automate infrastructure and deployment pipelines.
+
+Responsibilities:
+- Build CI/CD pipelines
+- Manage cloud infrastructure
+- Monitor system performance
+- Automate server provisioning
+- Ensure system reliability
+
+Required Skills:
+AWS, Azure, Docker, Kubernetes, Jenkins, Terraform, Linux, Shell Scripting, Monitoring Tools

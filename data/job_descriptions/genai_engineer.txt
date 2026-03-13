@@ -1,0 +1,13 @@
+Job Title: Generative AI Engineer
+
+We are hiring a Generative AI Engineer to build applications powered by Large Language Models.
+
+Responsibilities:
+- Develop RAG pipelines
+- Build LLM-powered chatbots
+- Implement vector databases
+- Optimize prompts and token usage
+- Deploy AI workflows using LangGraph
+
+Required Skills:
+Python, LLMs, LangChain, LangGraph, Vector Databases, Prompt Engineering, RAG, Transformers, FastAPI

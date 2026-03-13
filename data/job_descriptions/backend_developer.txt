@@ -1,0 +1,13 @@
+Job Title: Backend Developer
+
+We are seeking a Backend Developer to design server-side logic and maintain databases.
+
+Responsibilities:
+- Develop scalable backend systems
+- Create APIs and microservices
+- Manage databases and caching systems
+- Implement authentication and security
+- Work with cloud deployments
+
+Required Skills:
+Node.js, Python, Java, FastAPI, Django, SQL, MongoDB, Redis, Microservices, Docker, AWS

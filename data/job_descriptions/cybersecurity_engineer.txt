@@ -1,0 +1,13 @@
+Job Title: Cybersecurity Engineer
+
+We are hiring a Cybersecurity Engineer to protect systems and networks from cyber threats.
+
+Responsibilities:
+- Perform vulnerability assessments
+- Implement security measures
+- Monitor network traffic
+- Conduct penetration testing
+- Develop security policies
+
+Required Skills:
+Network Security, Ethical Hacking, Cryptography, Firewalls, SIEM Tools, Python, Risk Assessment
